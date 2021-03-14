@@ -1,1 +1,1 @@
-[Functional Requirements Document](https://github.com/jaketheholmes/Smapp/wiki/Functional-Requirements-Document)
+[Functional Requirements](https://github.com/jaketheholmes/Smapp/wiki/Functional-Requirements)
